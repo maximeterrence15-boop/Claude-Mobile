@@ -1,0 +1,51 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Great+Vibes&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:transparent}
+#glow{position:relative;width:900px;height:430px;overflow:hidden}
+#glow .halo{position:absolute;inset:0;background:
+  radial-gradient(ellipse 48% 46% at 50% 55%, rgba(255,236,170,.55) 0%, rgba(255,226,140,.25) 35%, rgba(0,178,214,.14) 62%, rgba(0,178,214,0) 80%)}
+#glow .rays{position:absolute;inset:0;opacity:.5;
+  background:repeating-conic-gradient(from 0deg at 50% 58%, rgba(214,165,50,.10) 0deg 5deg, transparent 5deg 12deg);
+  -webkit-mask:radial-gradient(ellipse 50% 50% at 50% 58%, #000 0 30%, transparent 75%)}
+.sp{position:absolute;background:radial-gradient(circle,#fff6d0 0,#e9b530 40%,transparent 70%);border-radius:50%}
+.star{position:absolute;width:26px;height:26px;background:#E9B530;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);filter:drop-shadow(0 0 4px #ffe08a)}
+#svc{margin-top:80px;width:270px;height:330px;box-sizing:border-box;border-radius:22px;padding:20px 20px 18px;
+  background:linear-gradient(160deg,rgba(6,28,40,.94),rgba(0,62,82,.92));
+  border:3px solid transparent;
+  box-shadow:0 10px 24px rgba(0,0,0,.35), inset 0 0 0 2px #C9921A;
+  font-family:Montserrat;color:#fff}
+#svc .t1{font-family:'Great Vibes';font-size:40px;line-height:.9;text-align:center;
+  background:linear-gradient(180deg,#FFF4C2,#E9B530 55%,#B8860B);-webkit-background-clip:text;color:transparent}
+#svc .t2{font-family:Cinzel;font-weight:800;font-size:22px;letter-spacing:4px;text-align:center;color:#fff;margin:2px 0 6px}
+#svc .ln{height:2px;margin:0 20px 10px;background:linear-gradient(90deg,transparent,#E9B530,transparent)}
+#svc ul{list-style:none;margin:0;padding:0}
+#svc li{display:flex;align-items:center;gap:11px;font-weight:600;font-size:17px;padding:6px 0;border-bottom:1px solid rgba(233,181,48,.18)}
+#svc li:last-child{border:none}
+#svc li i{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 30%,#FBE38A,#C9921A);color:#3a2600;font-style:normal;font-weight:800;font-size:14px}
+</style></head><body>
+<div id="glow"><div class="halo"></div><div class="rays"></div>
+ <div class="star" style="left:95px;top:120px"></div>
+ <div class="star" style="left:790px;top:110px;transform:scale(.8)"></div>
+ <div class="star" style="left:60px;top:330px;transform:scale(.6)"></div>
+ <div class="star" style="left:830px;top:320px;transform:scale(.7)"></div>
+ <div class="sp" style="left:150px;top:60px;width:10px;height:10px"></div>
+ <div class="sp" style="left:740px;top:50px;width:8px;height:8px"></div>
+ <div class="sp" style="left:120px;top:250px;width:7px;height:7px"></div>
+ <div class="sp" style="left:780px;top:240px;width:9px;height:9px"></div>
+ <div class="sp" style="left:200px;top:390px;width:6px;height:6px"></div>
+ <div class="sp" style="left:700px;top:395px;width:7px;height:7px"></div>
+</div>
+<div id="svc">
+ <div class="t1">Our</div><div class="t2">SERVICES</div><div class="ln"></div>
+ <ul>
+  <li><i>✓</i>Tax Preparation</li>
+  <li><i>✓</i>Money Transfer</li>
+  <li><i>✓</i>Printing &amp; Copies</li>
+  <li><i>✓</i>Notary Public</li>
+  <li><i>✓</i>Fax &amp; Scanning</li>
+  <li><i>✓</i>Bill Payments</li>
+ </ul>
+</div>
+</body></html>
