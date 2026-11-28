@@ -16,10 +16,9 @@ svg.layer{position:absolute;inset:0}
 .ico svg{width:26px;height:26px;fill:#fff}
 .txt{font-size:19px;font-weight:500;color:#1b2228;line-height:1.38}
 .sep{left:70px;height:2px;background:linear-gradient(90deg,#00B2D6,rgba(0,178,214,.15))}
-.pname{font-weight:800;font-size:27px;letter-spacing:1px;color:#fff;white-space:nowrap;text-align:center}
-.psub{font-weight:600;font-size:13.5px;letter-spacing:6px;text-align:center;
- background:linear-gradient(180deg,#f7dc7a,#c9971f 60%,#f0cf62);-webkit-background-clip:text;color:transparent}
-.qr{background:#fff;border-radius:12px;padding:9px;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.pname{font-weight:800;font-size:27px;letter-spacing:1px;color:#fff;text-shadow:0 2px 6px rgba(0,60,80,.35);white-space:nowrap;text-align:center}
+.psub{font-weight:700;font-size:13.5px;letter-spacing:6px;text-align:center;color:#0A1016}
+.qr{background:#fff;border-radius:12px;padding:9px;box-shadow:0 6px 18px rgba(0,60,80,.35)}
 .qr img{display:block;width:104px;height:104px}
 .tag{font-size:15px;font-weight:500;letter-spacing:1px;color:#5c6670;text-align:center;font-style:italic}
 .web{font-size:17px;font-weight:600;letter-spacing:5px;color:#0A1016;text-align:center}
@@ -35,17 +34,17 @@ const win='<rect x="430" y="98" width="545" height="422" rx="45"/>';
 const card=document.getElementById('card');
 let svg=`<svg class="layer" width="1050" height="600" viewBox="0 0 1050 600">
 <defs>
- <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1c26"/><stop offset=".55" stop-color="#0A1016"/><stop offset="1" stop-color="#05080b"/></linearGradient>
+ <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1cc6e8"/><stop offset=".55" stop-color="#00B2D6"/><stop offset="1" stop-color="#008cad"/></linearGradient>
  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dc7a"/><stop offset=".55" stop-color="#c9971f"/><stop offset="1" stop-color="#e9c455"/></linearGradient>
  <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1016" stop-opacity="0"/><stop offset="1" stop-color="#0A1016" stop-opacity=".55"/></linearGradient>
  <clipPath id="pc"><path d="${diag}"/></clipPath>
  <mask id="m"><rect width="1050" height="600" fill="#fff"/><g clip-path="url(#pc)" fill="#000">${win}</g></mask>
- <radialGradient id="glow" cx=".55" cy=".45" r=".6"><stop offset="0" stop-color="#00B2D6" stop-opacity=".22"/><stop offset="1" stop-color="#00B2D6" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glow" cx=".55" cy=".45" r=".6"><stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
  <filter id="ds" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="-6" dy="0" stdDeviation="8" flood-color="#000" flood-opacity=".25"/></filter>
 </defs>
 <path d="${diag}" fill="url(#pg)" ${back?'mask="url(#m)"':''} filter="url(#ds)"/>
-${back?`<g clip-path="url(#pc)">${win.replace('/>',' fill="url(#sh)"/>')}${win.replace('/>',' fill="#00B2D6" fill-opacity=".10"/>')}</g>`:`<path d="${diag}" fill="url(#glow)"/>`}
-<path d="${frame}" fill="none" stroke="#00B2D6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+${back?`<g clip-path="url(#pc)">${win.replace('/>',' fill="url(#sh)"/>')}${win.replace('/>',' fill="#00B2D6" fill-opacity=".12"/>')}</g>`:`<path d="${diag}" fill="url(#glow)"/>`}
+<path d="${frame}" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="700" y="34" width="120" height="20" rx="10" fill="url(#gold)"/>
 <rect x="520" y="547" width="120" height="20" rx="10" fill="url(#gold)"/>
 </svg>`;
