@@ -15,6 +15,8 @@ svg.layer{position:absolute;inset:0}
 .t{color:#fff;font-size:19px;font-weight:500;line-height:1.4}
 .t b{font-weight:800;font-size:23px;letter-spacing:.5px}
 .t small{display:block;font-size:12.5px;font-weight:700;letter-spacing:4px;color:#0A1016}
+.svc{left:0;width:1050px;display:flex;justify-content:center;align-items:center;gap:20px;font-weight:700;font-size:16px;letter-spacing:1.8px;color:#0A1016}
+.svc i{width:9px;height:9px;background:#00B2D6;transform:rotate(45deg);display:inline-block}
 </style></head><body><div class="card" id="c"></div>
 <script>
 const side=new URLSearchParams(location.search).get('side')||'front';
@@ -36,8 +38,11 @@ if(side==='front'){
   <circle cx="525" cy="300" r="250" fill="none" stroke="#A8ABB0" stroke-opacity=".18" stroke-width="70"/>
  </svg>
  <img class="abs" src="emblem.png" style="left:95px;top:95px;width:860px;opacity:.06;filter:grayscale(1)">
- <img class="abs" src="logo.png" style="left:245px;top:168px;width:560px">
- <div class="abs" style="left:465px;top:450px;width:120px;height:4px;border-radius:2px;background:linear-gradient(90deg,#00B2D6,#f3d36b,#00B2D6)"></div>`;
+ <img class="abs" src="logo.png" style="left:265px;top:92px;width:520px">
+ <div class="abs" style="left:465px;top:356px;width:120px;height:4px;border-radius:2px;background:linear-gradient(90deg,#00B2D6,#f3d36b,#00B2D6)"></div>
+ <div class="abs gold" style="left:0;width:1050px;top:378px;text-align:center;font-weight:700;font-size:13px;letter-spacing:6px">OUR SERVICES</div>
+ <div class="abs svc" style="top:410px">${['TAX PREPARATION','MONEY TRANSFER','PRINTING SERVICES'].join('<i></i>')}</div>
+ <div class="abs svc" style="top:452px">${['NOTARY PUBLIC','FAX &amp; SCANNING','SHIPPING'].join('<i></i>')}</div>`;
 }else{
  c.innerHTML=`
  <svg class="layer" viewBox="0 0 1050 600">
@@ -56,7 +61,7 @@ if(side==='front'){
    <path d="M87 30 V570" stroke="#E6E8EA" stroke-width="3" stroke-linecap="round" opacity=".9"/>
    <circle cx="87" cy="30" r="6" fill="#f3d36b"/><circle cx="87" cy="570" r="6" fill="#f3d36b"/>
   </svg>
-  <div class="node" style="top:62px"><div class="ic">${ic(P.bld)}</div><div class="t"><b>A1 DIVINE FIDELITY</b><small>MULTI-SERVICES LLC</small></div></div>
+  <div class="node" style="top:62px"><div class="ic">${ic(P.bld)}</div><div class="t"><b>A1 DIVINE FIDELITY</b><small>MULTI-SERVICES</small></div></div>
   <div class="node" style="top:186px"><div class="ic">${ic(P.phone)}</div><div class="t">(305) 330-2870<br>(305) 526-5136</div></div>
   <div class="node" style="top:310px"><div class="ic">${ic(P.mail)}</div><div class="t">contact@a1divinefidelity.com<br>www.a1divinefidelity.com</div></div>
   <div class="node" style="top:434px"><div class="ic">${ic(P.pin)}</div><div class="t">1691 NE 163rd Street<br>North Miami Beach, FL 33162</div></div>
