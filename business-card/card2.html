@@ -12,7 +12,7 @@ svg.layer{position:absolute;inset:0}
 .node{position:absolute;left:58px;display:flex;align-items:center;gap:24px}
 .ic{width:58px;height:58px;border-radius:50%;background:#0A1016;border:3px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,40,60,.35)}
 .ic svg{width:26px;height:26px}
-.t{color:#fff;font-size:23px;font-weight:500;line-height:1.4}
+.t{color:#fff;font-size:22px;font-weight:500;line-height:1.4}
 .t b{font-weight:800;font-size:27px;letter-spacing:.5px}
 .t small{display:block;font-size:15px;font-weight:700;letter-spacing:4px;color:#0A1016}
 .svc{left:0;width:1050px;display:flex;justify-content:center;align-items:center;gap:20px;font-weight:700;font-size:19px;letter-spacing:1.6px;color:#0A1016}
@@ -51,9 +51,10 @@ if(side==='front'){
   <circle cx="0" cy="600" r="110" fill="none" stroke="#c9971f" stroke-opacity=".45" stroke-width="2"/>
  </svg>
  <img class="abs" src="logo.png" style="left:50px;top:58px;width:380px">
- <div class="abs gold" style="left:40px;width:400px;top:260px;text-align:center;font-weight:700;font-size:16px;letter-spacing:5px">SCAN TO VISIT US</div>
+ <div class="abs gold" style="left:40px;width:400px;top:260px;text-align:center;font-weight:700;font-size:15px;letter-spacing:2.5px">SCAN TO REVIEW US ON GOOGLE</div>
  <div class="abs" style="left:150px;top:292px;padding:10px;border-radius:14px;border:3px solid #00B2D6;background:#fff">
-  <img src="qr-website.png" style="display:block;width:160px;height:160px"></div>
+  <div style="width:160px;height:160px"></div></div>
+ <div class="abs gold" style="left:40px;width:400px;top:486px;text-align:center;font-size:26px;letter-spacing:6px">★★★★★</div>
  <div class="abs panel">
   <svg class="layer" viewBox="0 0 572 600" width="572" height="600">
    <circle cx="572" cy="0" r="160" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
@@ -62,10 +63,11 @@ if(side==='front'){
    <path d="M87 30 V570" stroke="#E6E8EA" stroke-width="3" stroke-linecap="round" opacity=".9"/>
    <circle cx="87" cy="30" r="6" fill="#f3d36b"/><circle cx="87" cy="570" r="6" fill="#f3d36b"/>
   </svg>
-  <div class="node" style="top:62px"><div class="ic">${ic(P.bld)}</div><div class="t"><b>A1 DIVINE FIDELITY</b><small>MULTI-SERVICES</small></div></div>
-  <div class="node" style="top:186px"><div class="ic">${ic(P.phone)}</div><div class="t">(305) 330-2870<br>(305) 526-5136</div></div>
-  <div class="node" style="top:310px"><div class="ic">${ic(P.web)}</div><div class="t">www.a1divinefidelity.com</div></div>
-  <div class="node" style="top:434px"><div class="ic">${ic(P.pin)}</div><div class="t">1691 NE 163rd Street<br>North Miami Beach, FL 33162</div></div>
+  <div class="node" style="top:31px"><div class="ic">${ic(P.bld)}</div><div class="t"><b>A1 DIVINE FIDELITY</b><small>MULTI-SERVICES</small></div></div>
+  <div class="node" style="top:139px"><div class="ic">${ic(P.pin)}</div><div class="t">1691 NE 163rd Street<br>North Miami Beach, FL 33162</div></div>
+  <div class="node" style="top:247px"><div class="ic">${ic(P.phone)}</div><div class="t">(305) 330-2870<br>(305) 526-5136</div></div>
+  <div class="node" style="top:357px"><div class="ic">${ic(P.mail)}</div><div class="t">contact@a1divinefidelity.com</div></div>
+  <div class="node" style="top:465px"><div class="ic">${ic(P.web)}</div><div class="t">www.a1divinefidelity.com</div></div>
  </div>`;
 }
 </script></body></html>
