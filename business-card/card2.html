@@ -1,0 +1,65 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1050px;height:600px;font-family:Montserrat,sans-serif;background:#fff}
+.card{position:relative;width:1050px;height:600px;overflow:hidden;background:#fff}
+.abs{position:absolute}
+svg.layer{position:absolute;inset:0}
+.gold{background:linear-gradient(180deg,#f7dc7a,#c9971f 60%,#e9c455);-webkit-background-clip:text;color:transparent}
+.panel{left:478px;top:0;width:572px;height:600px;border-top-left-radius:80px;border-bottom-left-radius:80px;
+ background:linear-gradient(150deg,#22c8ea 0%,#00B2D6 45%,#0090b2 100%);overflow:hidden;box-shadow:-8px 0 24px rgba(0,80,100,.18)}
+.node{position:absolute;left:58px;display:flex;align-items:center;gap:24px}
+.ic{width:58px;height:58px;border-radius:50%;background:#0A1016;border:3px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,40,60,.35)}
+.ic svg{width:26px;height:26px}
+.t{color:#fff;font-size:19px;font-weight:500;line-height:1.4}
+.t b{font-weight:800;font-size:23px;letter-spacing:.5px}
+.t small{display:block;font-size:12.5px;font-weight:700;letter-spacing:4px;color:#0A1016}
+</style></head><body><div class="card" id="c"></div>
+<script>
+const side=new URLSearchParams(location.search).get('side')||'front';
+const G='<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dc7a"/><stop offset=".55" stop-color="#c9971f"/><stop offset="1" stop-color="#e9c455"/></linearGradient></defs>';
+const ic=p=>`<svg viewBox="0 0 24 24">${G}<path fill="url(#g)" d="${p}"/></svg>`;
+const P={
+bld:'M3 21V7l9-4 9 4v14h-6v-5h-6v5zm5-11h2V8H8zm6 0h2V8h-2zm-6 4h2v-2H8zm6 0h2v-2h-2z',
+phone:'M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z',
+mail:'M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z',
+pin:'M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'};
+const c=document.getElementById('c');
+if(side==='front'){
+ c.innerHTML=`
+ <svg class="layer" viewBox="0 0 1050 600">
+  <circle cx="20" cy="20" r="150" fill="none" stroke="#00B2D6" stroke-opacity=".55" stroke-width="3"/>
+  <circle cx="20" cy="20" r="118" fill="none" stroke="#c9971f" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="1040" cy="600" r="170" fill="none" stroke="#00B2D6" stroke-opacity=".55" stroke-width="3"/>
+  <circle cx="1040" cy="600" r="136" fill="none" stroke="#c9971f" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="525" cy="300" r="250" fill="none" stroke="#A8ABB0" stroke-opacity=".18" stroke-width="70"/>
+ </svg>
+ <img class="abs" src="emblem.png" style="left:95px;top:95px;width:860px;opacity:.06;filter:grayscale(1)">
+ <img class="abs" src="logo.png" style="left:245px;top:168px;width:560px">
+ <div class="abs" style="left:465px;top:450px;width:120px;height:4px;border-radius:2px;background:linear-gradient(90deg,#00B2D6,#f3d36b,#00B2D6)"></div>`;
+}else{
+ c.innerHTML=`
+ <svg class="layer" viewBox="0 0 1050 600">
+  <circle cx="0" cy="600" r="140" fill="none" stroke="#00B2D6" stroke-opacity=".5" stroke-width="3"/>
+  <circle cx="0" cy="600" r="110" fill="none" stroke="#c9971f" stroke-opacity=".45" stroke-width="2"/>
+ </svg>
+ <img class="abs" src="logo.png" style="left:50px;top:58px;width:380px">
+ <div class="abs gold" style="left:40px;width:400px;top:262px;text-align:center;font-weight:700;font-size:14px;letter-spacing:5px">SCAN TO VISIT US</div>
+ <div class="abs" style="left:150px;top:292px;padding:10px;border-radius:14px;border:3px solid #00B2D6;background:#fff">
+  <img src="qr-website.png" style="display:block;width:160px;height:160px"></div>
+ <div class="abs panel">
+  <svg class="layer" viewBox="0 0 572 600" width="572" height="600">
+   <circle cx="572" cy="0" r="160" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+   <circle cx="572" cy="0" r="125" fill="none" stroke="#f3d36b" stroke-opacity=".6" stroke-width="2"/>
+   <circle cx="572" cy="600" r="120" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3"/>
+   <path d="M87 30 V570" stroke="#E6E8EA" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+   <circle cx="87" cy="30" r="6" fill="#f3d36b"/><circle cx="87" cy="570" r="6" fill="#f3d36b"/>
+  </svg>
+  <div class="node" style="top:62px"><div class="ic">${ic(P.bld)}</div><div class="t"><b>A1 DIVINE FIDELITY</b><small>MULTI-SERVICES LLC</small></div></div>
+  <div class="node" style="top:186px"><div class="ic">${ic(P.phone)}</div><div class="t">(305) 330-2870<br>(305) 526-5136</div></div>
+  <div class="node" style="top:310px"><div class="ic">${ic(P.mail)}</div><div class="t">contact@a1divinefidelity.com<br>www.a1divinefidelity.com</div></div>
+  <div class="node" style="top:434px"><div class="ic">${ic(P.pin)}</div><div class="t">1691 NE 163rd Street<br>North Miami Beach, FL 33162</div></div>
+ </div>`;
+}
+</script></body></html>
